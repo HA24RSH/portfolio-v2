@@ -1,5 +1,6 @@
 import EcoCartLogo from "../assets/projects-imgs/Eco-Cart-logo.jpg";
 import ValoraLogo from "../assets/projects-imgs/Valora-logo.png";
+import CvScopeLogo from "../assets/projects-imgs/CvScope-logo.png";
 
 const projects = [
     {
@@ -14,6 +15,12 @@ const projects = [
         title: 'Valora',
         description: 'Valora is a interview prep platform.',
         gitHub: 'https://github.com/Atharv-28/Valora'
+    },
+    {
+        img: CvScopeLogo,
+        title: 'CvScope',
+        description: 'CvScope is a smart resume analysis platform.',
+        gitHub: 'https://github.com/HA24RSH/CVScope'
     }
 ]
 

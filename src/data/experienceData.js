@@ -9,7 +9,7 @@ const experiences = [
   {
     company: 'Eco-Cart',
     badge: null,
-    role: 'Frontend Engineer (Volunteer)',
+    role: 'Frontend Engineer',
     period: 'August 2024 – December 2024',
     location: 'Remote',
   },
