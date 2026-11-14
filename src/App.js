@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Navbar } from './components/common/Navbar';
 import { Footer } from './components/common/Footer';
-import { Home } from './pages/Home';
+import { Home } from './pages/home';
 import { Work } from './pages/Work';
 import { BlogPage } from './pages/blog/BlogPage';
 import { BlogPost } from './pages/blog/BlogPost';
