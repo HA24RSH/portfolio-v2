@@ -6,7 +6,7 @@ export const siteConfig = {
   bio: 'Love to build cool stuff — full-stack engineer obsessed with clean code and great UX.',
   github: 'https://github.com/HA24RSH',
   linkedin: 'https://www.linkedin.com/in/harshvardhan-gadagade/',
-  twitter: 'https://x.com/haarshhqt',
+  twitter: 'https://x.com/harshhtbh',
   resumeUrl: '/resume.pdf',
   quote: {
     text: '"The secret of getting ahead is getting started."',
