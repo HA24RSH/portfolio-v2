@@ -1,5 +1,6 @@
-import experiences from '../../data/experienceData';
-import './Experience.css';
+import experiences from "../../data/experienceData";
+import "./Experience.css";
+import { Link } from "react-router-dom";
 
 export const Experience = () => {
   return (
@@ -30,7 +31,9 @@ export const Experience = () => {
       </div>
 
       <div className="exp__footer">
-        <button className="ghost-btn">Show all work experiences</button>
+        <Link to="/work">
+          <button className="ghost-btn">Show all work experiences</button>
+        </Link>
       </div>
     </section>
   );
