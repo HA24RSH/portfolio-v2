@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Navbar } from './components/common/Navbar';
 import { Footer } from './components/common/Footer';
+import { Quote } from './components/common/Quote';
 import { Home } from './pages/home';
 import { Work } from './pages/Work';
 import { BlogPage } from './pages/blog/BlogPage';
@@ -34,6 +35,9 @@ function App() {
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/resume" element={<ResumePage />} />
           </Routes>
+          <div className="content-col">
+            <Quote />
+          </div>
         </main>
         <Footer />
       </Router>
