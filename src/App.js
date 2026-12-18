@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { Navbar } from './components/common/Navbar';
 import { Footer } from './components/common/Footer';
 import { Quote } from './components/common/Quote';
@@ -9,6 +9,16 @@ import { BlogPage } from './pages/blog/BlogPage';
 import { BlogPost } from './pages/blog/BlogPost';
 import { ResumePage } from './pages/resume/ResumePage';
 import './App.css';
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -26,6 +36,7 @@ function App() {
   return (
     <div className="App">
       <Router>
+        <ScrollToTop />
         <Navbar theme={theme} toggleTheme={toggleTheme} />
         <main className="App-body">
           <Routes>
