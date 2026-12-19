@@ -2,7 +2,7 @@ const experiences = [
   {
     company: "Freelance QA Testing",
     badge: "Working",
-    role: "Manual QA Tester",
+    role: "QA Tester",
     period: "November 2026 – Present",
     location: "Remote",
   },
