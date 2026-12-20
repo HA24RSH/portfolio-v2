@@ -10,7 +10,6 @@
 /* ── Experience section ────────────── */
 .exp {
   padding: 2rem 0;
-  border-top: 1px solid var(--border);
   animation: fadeUp 0.55s ease 0.1s both;
 }
 

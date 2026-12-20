@@ -22,11 +22,9 @@
   align-items: center;
   gap: 1.5rem;
   padding: 1rem 0;
-  border-bottom: 1px solid var(--border);
   transition: background var(--transition);
 }
 
-.blogpage__item:first-child { border-top: 1px solid var(--border); }
 .blogpage__item:hover .blogpage__title { color: var(--text-primary); }
 .blogpage__item:hover .blogpage__read { color: var(--text-primary); }
 
