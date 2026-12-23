@@ -5,6 +5,7 @@ import { Footer } from './components/common/Footer';
 import { Quote } from './components/common/Quote';
 import { Home } from './pages/home';
 import { Work } from './pages/Work';
+import { ProjectsPage } from './pages/ProjectsPage';
 import { BlogPage } from './pages/blog/BlogPage';
 import { BlogPost } from './pages/blog/BlogPost';
 import { ResumePage } from './pages/resume/ResumePage';
@@ -42,6 +43,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/work" element={<Work />} />
+            <Route path="/projects" element={<ProjectsPage />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/resume" element={<ResumePage />} />

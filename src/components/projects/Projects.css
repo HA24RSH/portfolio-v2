@@ -1,0 +1,39 @@
+.projects--preview {
+  padding: 2rem 0;
+  animation: fadeUp 0.55s ease 0.12s both;
+}
+
+.projects--page {
+  padding: 3rem 0;
+}
+
+.projects__page-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.02em;
+}
+
+.projects__subtitle {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.projects__footer {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}

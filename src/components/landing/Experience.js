@@ -2,10 +2,17 @@ import experiences from "../../data/experienceData";
 import "./Experience.css";
 import { Link } from "react-router-dom";
 
-export const Experience = () => {
+export const Experience = ({ fullPage = false }) => {
   return (
-    <section className="exp" id="work-section">
-      <h2 className="section-title">Experience</h2>
+    <section className={`exp${fullPage ? ' exp--page' : ''}`} id="work-section">
+      {fullPage ? (
+        <>
+          <h1 className="exp__page-title">Work Experience</h1>
+          <p className="exp__page-subtitle">My work experiences across different roles.</p>
+        </>
+      ) : (
+        <h2 className="section-title">Experience</h2>
+      )}
 
       <div className="exp__list">
         {experiences.map((exp, i) => (
@@ -30,11 +37,13 @@ export const Experience = () => {
         ))}
       </div>
 
-      <div className="exp__footer">
-        <Link to="/work">
-          <button className="ghost-btn">Show all work experiences</button>
-        </Link>
-      </div>
+      {!fullPage && (
+        <div className="exp__footer">
+          <Link to="/work">
+            <button className="ghost-btn">Show all work experiences</button>
+          </Link>
+        </div>
+      )}
     </section>
   );
 };

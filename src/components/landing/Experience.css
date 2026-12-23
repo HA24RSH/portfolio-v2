@@ -13,6 +13,25 @@
   animation: fadeUp 0.55s ease 0.1s both;
 }
 
+.exp--page {
+  padding: 0;
+  animation: none;
+}
+
+.exp__page-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.02em;
+}
+
+.exp__page-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
 .exp__list {
   display: flex;
   flex-direction: column;

@@ -206,5 +206,9 @@
 /* ── Mobile ────────────────────────── */
 @media (max-width: 600px) {
   .navbar__search-text, .navbar__kbd { display: none; }
-  .navbar__links { gap: 1.1rem; }
+  .navbar__links { gap: 0.55rem; }
+  .navbar__link { font-size: 0.75rem; white-space: nowrap; }
+  .navbar__actions { gap: 0.3rem; }
+  .navbar__search { padding: 0.3rem 0.4rem; }
+  .navbar__theme { width: 28px; height: 28px; }
 }

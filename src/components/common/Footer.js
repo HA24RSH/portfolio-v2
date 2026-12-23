@@ -9,9 +9,9 @@ import './Footer.css';
 const navLinks = [
   { label: 'Home',     to: '/' },
   { label: 'Work',     to: '/work' },
+  { label: 'Projects', to: '/projects' },
   { label: 'Blog',     to: '/blog' },
   { label: 'Resume',   to: '/resume' },
-  { label: 'Projects', to: '/work' },
 ];
 
 const socials = [

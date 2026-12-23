@@ -1,32 +1,22 @@
-import GitHubIcon from "@mui/icons-material/GitHub";
-import "./projects.css";
-import projects from "../data/projectData";
+import GitHubIcon from '@mui/icons-material/GitHub';
+import './ProjectCard.css';
 
-const ProjectCard = ({ img, title, description, gitHub }) => {
-  return (
-    <div className="project-card" id="project-section">
-      <img src={img} alt={title} />
-      <h3>{title}</h3>
-      <p>{description}</p>
-      <a href={gitHub} target="_blank" rel="noopener noreferrer">
-        <GitHubIcon fontSize="large" color="secondary"/>
+export const ProjectCard = ({ project }) => (
+  <article className="project-card">
+    <img className="project-card__image" src={project.img} alt={`${project.title} project`} />
+    <div className="project-card__content">
+      <h3 className="project-card__title">{project.title}</h3>
+      <p className="project-card__description">{project.description}</p>
+      <a
+        className="project-card__link"
+        href={project.gitHub}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`View ${project.title} on GitHub`}
+      >
+        <GitHubIcon sx={{ fontSize: 16 }} />
+        View on GitHub
       </a>
     </div>
-  );
-};
-
-export const Projects = () => {
-  return (
-    <div className="projects-container">
-      {projects.map((project, index) => (
-        <ProjectCard
-          key={index}
-          img={project.img}
-          title={project.title}
-          description={project.description}
-          gitHub={project.gitHub}
-        />
-      ))}
-    </div>
-  );
-};
+  </article>
+);

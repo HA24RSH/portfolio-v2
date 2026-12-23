@@ -1,20 +1,53 @@
-.project-card{
-    display: flex;
-    flex-direction: column;
-}
-.project-card img{
-    width: 10vw;
-    height: auto;
-    align-self: center;
+.project-card {
+  overflow: hidden;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition), background var(--transition);
 }
 
-.project-card h3{
-    font-size: 1.5rem;
-    margin: 0.5rem 0;
-    align-self: center;
+.project-card:hover {
+  border-color: var(--border-light);
+  background: var(--bg-card);
 }
 
-.project-card a{
-    text-decoration: none;
-    align-self: end;
+.project-card__image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: var(--bg-card);
+}
+
+.project-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 1rem;
+}
+
+.project-card__title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.project-card__description {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.project-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.2rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+
+.project-card__link:hover {
+  color: var(--text-primary);
 }
