@@ -1,4 +1,4 @@
-import EcoCartLogo from "../assets/projects-imgs/Eco-Cart-logo.jpg";
+import EcoCartLogo from "../assets/projects-imgs/Eco-Cart-logo.png";
 import ValoraLogo from "../assets/projects-imgs/Valora-logo.png";
 import CvScopeLogo from "../assets/projects-imgs/CvScope-logo.png";
 import StreakForge from "../assets/projects-imgs/StreakForge-logo.png";

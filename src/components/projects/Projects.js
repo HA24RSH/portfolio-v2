@@ -19,7 +19,7 @@ export const Projects = ({ preview = false }) => {
 
       <div className="projects__grid">
         {displayedProjects.map((project) => (
-          <ProjectCard key={project.title} project={project} />
+          <ProjectCard key={project.title} project={project} compact={preview} />
         ))}
       </div>
 

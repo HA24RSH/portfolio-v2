@@ -1,8 +1,8 @@
 import GitHubIcon from '@mui/icons-material/GitHub';
 import './ProjectCard.css';
 
-export const ProjectCard = ({ project }) => (
-  <article className="project-card">
+export const ProjectCard = ({ project, compact = false }) => (
+  <article className={`project-card${compact ? ' project-card--compact' : ''}`}>
     <img className="project-card__image" src={project.img} alt={`${project.title} project`} />
     <div className="project-card__content">
       <h3 className="project-card__title">{project.title}</h3>
